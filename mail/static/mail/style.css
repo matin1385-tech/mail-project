@@ -1,0 +1,31 @@
+.logo-e {
+    display:inline-block;
+    font-weight: 900;
+    font-size: 1.4rem;
+    line-height: 1;
+    padding: 6px 10px;
+    border-radius: 8px;
+    background: linear-gradient(45deg,#e53935,#fb8c00,#43a047,#1e88e5,#8e24aa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text; 
+    color: transparent;
+}
+
+body[data-bs-theme="dark"] {
+    background-color: #0f1115;
+    color: #e9ecef;
+}
+
+body[data-bs-theme="light"]{
+    background-color: #f6f8fb;
+    color: #212529;
+}
+
+.card.mail-item {
+    cursor: pointer;
+}
+
+.mail-item.unread {
+    border-left: 6px solid #0d6efd;
+}

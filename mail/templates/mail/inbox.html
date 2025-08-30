@@ -1,0 +1,30 @@
+{% extends 'mail/layout.html' %}
+{% load static %}
+
+{% block content %}
+  <div id="alerts"></div>
+  <div id="mailbox-view"></div>
+  <div id="compose-view" class="d-none">
+    <h3 class="mb-3">Compose</h3>
+    <form id="compose-form">
+      <div class="mb-3">
+        <label class="form-label">To</label>
+        <input id="compose-recipients" class="form-control" placeholder="username1, username2">
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Subject</label>
+        <input id="compose-subject" class="form-control">
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Body</label>
+        <textarea id="compose-body" class="form-control" rows="6"></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit">Send</button>
+      <button class="btn btn-secondary ms-2" id="compose-cancel" type="button">Cancel</button>
+    </form>
+  </div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{% static 'mail/inbox.js' %}"></script>
+{% endblock %}
